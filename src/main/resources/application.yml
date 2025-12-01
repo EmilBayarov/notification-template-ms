@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://mongo:12345@localhost:28018/notificationDb?authSource=admin
+#      uri: mongodb://localhost:28018/notificationDb?authSource=admin
+#      username: mongo
+#      password: 12345
+
+server:
+  port: 8081
